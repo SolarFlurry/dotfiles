@@ -34,7 +34,5 @@ shell-integration-features = no-cursor
 background-opacity = 0.9
 background-blur = 100
 
-command = ~/.local/bin/tmux new-session -A -s main
-
 # keybinds
 config-file = keybinds.conf

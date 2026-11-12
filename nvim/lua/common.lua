@@ -42,6 +42,8 @@ vim.opt.softtabstop = 4
 vim.opt.showcmdloc = 'statusline'
 
 vim.opt.wrap = false
+vim.opt.sidescroll = 0;
+vim.opt.sidescrolloff = 0;
 
 vim.opt.cursorline = true
 vim.opt.number = true
