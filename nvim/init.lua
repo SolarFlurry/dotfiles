@@ -31,7 +31,7 @@ vim.pack.add ({
 
 require('render-markdown').setup({})
 
-require"common"
+require"opts"
 -- require"plugins.barbar_tabs"
 require"plugins.lua_line"
 require"treesitter"
