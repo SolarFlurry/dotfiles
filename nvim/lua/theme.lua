@@ -1,7 +1,7 @@
-local C = require("catppuccin.palettes").get_palette("macchiato")
+local C = require("catppuccin.palettes").get_palette("mocha")
 
 require("catppuccin").setup({
-    flavour = "macchiato",
+    flavour = "mocha",
     integrations = {
         nvimtree = true,
         barbar = true,

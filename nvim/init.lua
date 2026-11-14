@@ -1,6 +1,6 @@
 local vim = vim
 
-require('vim._core.ui2').enable()
+-- require('vim._core.ui2').enable()
 vim.o.cmdheight = 0
 
 vim.pack.add ({

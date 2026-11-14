@@ -2,7 +2,6 @@ require("nvim-treesitter").setup({})
 
 require('nvim-treesitter').install({
     "lua",
-    "mcfunction",
 	"typescript",
     "javascript",
     "json",
@@ -45,6 +44,7 @@ vim.api.nvim_create_autocmd('User', {
                 url = "https://github.com/phoenixr-codes/tree-sitter-mcfunction.git",
                 files = { "src/parser.c" },
                 branch = "main",
+                queries = "queries",
             },
             filetype = "mcfunction"
         }

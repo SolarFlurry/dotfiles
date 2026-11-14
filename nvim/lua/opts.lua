@@ -53,6 +53,8 @@ vim.keymap.set('t', '<Esc>', '<C-\\><C-n>')
 
 vim.opt.fileformat = "unix"
 
+-- vim.opt.shortmess:append("W")
+
 vim.g.mapleader = " "
 
 vim.lsp.inlay_hint.enable(false)

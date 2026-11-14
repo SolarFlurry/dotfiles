@@ -1,4 +1,4 @@
-theme = Catppuccin Macchiato
+theme = Catppuccin Mocha
 font-family = JetBrainsMono Nerd Font
 font-style = ExtraLight
 font-style-italic = ExtraLight Italic
@@ -32,7 +32,7 @@ cursor-style-blink = false
 shell-integration-features = no-cursor
 
 background-opacity = 0.9
-background-blur = 100
+background-blur = 50
 
 # keybinds
 config-file = keybinds.conf
