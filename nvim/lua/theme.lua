@@ -1,7 +1,7 @@
-local C = require("catppuccin.palettes").get_palette("mocha")
+local C = require("catppuccin.palettes").get_palette("macchiato")
 
 require("catppuccin").setup({
-    flavour = "mocha",
+    flavour = "macchiato",
     integrations = {
         nvimtree = true,
         barbar = true,
@@ -75,7 +75,6 @@ require("catppuccin").setup({
             LspInlayHint = { style = { "italic" }},
 
             WinBar = { fg = colors.subtext1 },
-            TinyCmdlineNormal = { bg = colors.mantle },
 
             IblIndent = { fg = colors.surface1 },
             IblScopeHighlight = { fg = colors.overlay1 },
